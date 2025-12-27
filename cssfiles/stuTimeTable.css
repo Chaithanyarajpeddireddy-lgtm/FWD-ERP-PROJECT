@@ -1,0 +1,122 @@
+* 
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header 
+{
+    width: 100%;
+    height: 20vh;
+    background: linear-gradient(to right, #2c3e50, #4b79a1);
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.header img 
+{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.container 
+{
+    display: flex;
+}
+
+.aside 
+{
+    width: 250px;
+    height: 94vh;
+    background: linear-gradient(to bottom, #b5e0f1, #95a7c2);
+    padding: 26px;
+    flex: 1;
+}
+
+.aside ul 
+{
+    list-style: none;
+    padding: 5px;
+}
+
+.aside li 
+{
+    margin-bottom: 19px;
+    padding: 11px;
+    background: linear-gradient(to right, #d6ebf0, #ddeaee);
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.aside li:hover 
+{
+    background: linear-gradient(to right, #929ea3, #dfe6e9);
+}
+.aside ul li a
+{
+  text-decoration: none;
+  color:black;
+}
+
+.section 
+{
+    flex: 4;
+    
+}
+.time-table 
+{
+    width: 70%;
+    margin: 40px 40px 20px 130px;        
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+}
+
+.time-table table 
+{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;       
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 12px #2c3e50;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.time-table table td 
+{
+    padding: 20px 29px;
+    border: 1px solid #95a7c2;
+    font-size: 15px;
+}
+.time-table table tr:nth-child(odd) 
+{
+    background: linear-gradient(to right, #d6ebf0, #ddeaee);
+}
+.time-table table tr:nth-child(even) 
+{
+    background: #f5f7fa;
+}
+
+.time-table table td:first-child 
+{
+    font-weight: 700;
+    text-transform: capitalize;
+    background: #b5e0f1;
+    color: #2c3e50;
+    width: 120px;
+}
+
+.footer 
+{
+    text-align: center;
+    background: linear-gradient(to right, #2c3e50, #4b79a1);
+    color: white;
+    padding: 10px;
+    height: 10vh;
+}

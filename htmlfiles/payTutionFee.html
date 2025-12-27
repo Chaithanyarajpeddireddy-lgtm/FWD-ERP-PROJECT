@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fee Payment Portal</title>
+  <link rel="stylesheet" href="../cssfiles/payTutionFee.css" />
+</head>
+<body>
+  <div class="header">
+    <img src="../images/kluniversitylogo.jpg" />
+  </div>
+
+  <div class="container">
+    <div class="aside">
+           <ul>
+               <li><a href="../htmlfiles/stuHome.html">🏠 Homepage</a></li>
+               <li><a href="../htmlfiles/Stuprofile.html">👤 Profile</a></li>
+               <li><a href="../htmlfiles/StudentTT.html">📅 Timetable</a></li>
+               <li><a href="../htmlfiles/stuAtt.html">📝 Attendance</a></li>
+               <li><a href="../htmlfiles/stucourse.html">📚 Courses</a></li>
+               <li><a href="../htmlfiles/feepayments.html">💳 Fee Payments</a></li>
+            </ul>
+        </div>
+
+    <div class="section">
+      <form class="payment-form">
+        <h2>💳 Fee Payment Form</h2>
+
+        <label>Pay - Study Year</label>
+        <select id="studyYear" name="studyYear">
+          <option disabled selected>Select Year Of Study</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+        </select>
+
+        <label>Semester</label>
+        <select id="semester" name="semester">
+          <option disabled selected>Select Semester</option>
+          <option>Odd Sem</option>
+          <option>Even Sem</option>
+          <option>Summer Term</option>
+        </select>
+    
+
+        <label>Payment For</label>
+        <select id="paymentFor" name="paymentFor">
+          <option disabled selected>Select Payment Item</option>
+          <option>Semester 1 Tuition Fee = ₹0</option>
+          <option>Semester 2 Tuition Fee = ₹0</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email"  name="email" placeholder="Enter your email" />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel"  name="phone" placeholder="Enter your phone number" />
+
+        <label>Currency</label>
+        <select id="currency" name="currency">
+          <option disabled selected>Select Currency Format</option>
+          <option>INR</option>
+          <option>USD</option>
+          <option>EUR</option>
+        </select>
+
+        <label>Amount</label>
+        <input type="number" name="amount" placeholder="Enter amount" />
+
+        <label for="bank">Bank</label>
+        <input type="text"  name="bank" placeholder="Enter bank name" />
+
+        <div class="form-buttons">
+          <button type="submit">Place Order</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; KL Enterprise Resource Learning Platform done by Raja Hithesh, Chaitanya Raj, Satyanarayana.</p>
+  </div>
+</body>
+</html>

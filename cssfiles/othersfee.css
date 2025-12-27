@@ -1,0 +1,152 @@
+* 
+{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.header 
+{
+  width: 100%;
+  height: 20vh;
+  background: linear-gradient(to right, #2c3e50, #4b79a1);
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.header img 
+{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.container 
+{
+  display: flex;
+}
+
+.aside 
+{
+  width: 250px;
+  height: 150vh;
+  background: linear-gradient(to bottom, #b5e0f1, #95a7c2);
+  padding: 26px;
+  flex: 1;
+}
+
+.aside ul 
+{
+  list-style: none;
+  padding: 5px;
+}
+
+.aside li 
+{
+  margin-bottom: 19px;
+  padding: 11px;
+  background: linear-gradient(to right, #d6ebf0, #ddeaee);
+  border-radius: 7px;
+  cursor: pointer;
+}
+.aside li:hover 
+{
+  background: linear-gradient(to right, #929ea3, #dfe6e9);
+}
+.aside ul li a
+{
+  text-decoration: none;
+  color:black;
+}
+
+.section 
+{
+  flex: 4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.footer 
+{
+  text-align: center;
+  background: linear-gradient(to right, #2c3e50, #4b79a1);
+  color: white;
+  padding: 10px;
+  height: 10vh;
+}
+.fee-form 
+{
+  background: linear-gradient(to right, #d6ebf0, #ddeaee);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(75, 121, 161, 0.6);
+  animation: glow 2s infinite alternate;
+  width: 100%;
+  max-width: 500px;
+}
+
+.fee-form h2 
+{
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.fee-form label 
+{
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.fee-form select,
+.fee-form input 
+{
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #f7f9fa;
+}
+.form-buttons 
+{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.form-buttons button 
+{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #4b79a1, #2c3e50);
+  color: white;
+  cursor: pointer;
+  
+}
+
+.form-buttons button:hover 
+{
+  
+  box-shadow: 0 0 15px rgba(75, 121, 161, 0.8);
+}
+
+@keyframes glow 
+{
+  from 
+  {
+    box-shadow: 0 0 10px rgba(75, 121, 161, 0.4);
+  }
+  to 
+  {
+    box-shadow: 0 0 25px rgba(75, 121, 161, 0.9);
+  }
+}
